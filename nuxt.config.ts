@@ -14,6 +14,14 @@ export default defineNuxtConfig({
       ],
     },
   },
+  // GitHub Pages serves static files only, so prerender to .output/public.
+  // The preset also writes .nojekyll, without which Pages' Jekyll pass would
+  // drop the whole _nuxt/ asset directory for its leading underscore.
+  // No app.baseURL is set: the site is served from the root of a custom
+  // domain (public/CNAME), so the default "/" is right.
+  nitro: {
+    preset: "github-pages",
+  },
   compatibilityDate: "2025-07-15",
   devtools: { enabled: true },
   icon: {
