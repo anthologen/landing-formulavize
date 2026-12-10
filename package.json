@@ -17,7 +17,7 @@
   "license": "MPL-2.0",
   "type": "module",
   "scripts": {
-    "build": "nuxt build",
+    "build": "nuxt typecheck && nuxt build",
     "dev": "nuxt dev",
     "generate": "nuxt generate",
     "preview": "nuxt preview",
@@ -41,6 +41,7 @@
     "eslint-config-prettier": "^10.2.0",
     "eslint-plugin-prettier": "^5.5.7",
     "prettier": "^3.10.2",
-    "typescript": "^6.0.3"
+    "typescript": "^6.0.3",
+    "vue-tsc": "^3.4.1"
   }
 }
