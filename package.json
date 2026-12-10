@@ -1,0 +1,37 @@
+{
+  "name": "@formulavize/landing-formulavize",
+  "version": "0.0.1",
+  "description": "Landing page for Formulavize",
+  "keywords": [
+    "formulavize",
+    "homepage"
+  ],
+  "homepage": "https://github.com/formulavize/landing-formulavize#readme",
+  "bugs": {
+    "url": "https://github.com/formulavize/landing-formulavize/issues"
+  },
+  "repository": {
+    "type": "git",
+    "url": "git+https://github.com/formulavize/landing-formulavize.git"
+  },
+  "license": "MPL-2.0",
+  "type": "module",
+  "scripts": {
+    "build": "nuxt build",
+    "dev": "nuxt dev",
+    "generate": "nuxt generate",
+    "preview": "nuxt preview",
+    "postinstall": "nuxt prepare"
+  },
+  "dependencies": {
+    "@nuxt/icon": "^2.6.5",
+    "@nuxtjs/color-mode": "^4.2.0",
+    "nuxt": "^4.7.1",
+    "vue": "^3.5.46",
+    "vue-router": "^5.5.3"
+  },
+  "devDependencies": {
+    "@iconify-json/lucide": "^1.2.164",
+    "@iconify-json/simple-icons": "^1.2.105"
+  }
+}
