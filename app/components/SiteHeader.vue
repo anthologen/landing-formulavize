@@ -1,8 +1,8 @@
 <script setup lang="ts">
-const colorMode = useColorMode()
+const colorMode = useColorMode();
 
 function toggleTheme() {
-  colorMode.preference = colorMode.value === 'dark' ? 'light' : 'dark'
+  colorMode.preference = colorMode.value === "dark" ? "light" : "dark";
 }
 </script>
 
@@ -21,8 +21,18 @@ function toggleTheme() {
           title="Switch color theme"
           @click="toggleTheme"
         >
-          <Icon class="icon-moon" name="lucide:moon" size="20" aria-hidden="true" />
-          <Icon class="icon-sun" name="lucide:sun" size="20" aria-hidden="true" />
+          <Icon
+            class="icon-moon"
+            name="lucide:moon"
+            size="20"
+            aria-hidden="true"
+          />
+          <Icon
+            class="icon-sun"
+            name="lucide:sun"
+            size="20"
+            aria-hidden="true"
+          />
         </button>
         <a
           class="icon-button"
