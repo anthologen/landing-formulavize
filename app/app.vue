@@ -1,7 +1,9 @@
 <template>
   <div>
     <SiteHeader />
-    <main />
+    <main>
+      <OvenGraphic />
+    </main>
   </div>
 </template>
 
@@ -53,5 +55,11 @@ body {
   font-family:
     ui-sans-serif, system-ui, -apple-system, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
   -webkit-font-smoothing: antialiased;
+}
+
+main {
+  display: grid;
+  place-items: center;
+  padding: clamp(48px, 9vh, 112px) var(--gutter);
 }
 </style>
