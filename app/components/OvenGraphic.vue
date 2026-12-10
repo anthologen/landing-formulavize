@@ -1,5 +1,9 @@
 <template>
-  <div class="oven" role="img" aria-label="The Formulavize logo baking behind an oven door">
+  <div
+    class="oven"
+    role="img"
+    aria-label="The Formulavize logo baking behind an oven door"
+  >
     <div class="oven-panel">
       <span class="oven-dial" />
       <span class="oven-dial" />
@@ -106,7 +110,11 @@
 .oven-glow {
   position: absolute;
   inset: 0;
-  background: radial-gradient(ellipse at 50% 78%, #ff5021 0%, rgba(255, 80, 33, 0) 72%);
+  background: radial-gradient(
+    ellipse at 50% 78%,
+    #ff5021 0%,
+    rgba(255, 80, 33, 0) 72%
+  );
   animation: oven-pulse 5s ease-in-out infinite;
 }
 
@@ -136,7 +144,11 @@
   inset: 0;
   pointer-events: none;
   background:
-    linear-gradient(118deg, rgba(255, 255, 255, 0.07) 0 26%, rgba(255, 255, 255, 0) 26%),
+    linear-gradient(
+      118deg,
+      rgba(255, 255, 255, 0.07) 0 26%,
+      rgba(255, 255, 255, 0) 26%
+    ),
     rgba(10, 12, 14, 0.38);
 }
 
