@@ -2,6 +2,13 @@
   <div>
     <SiteHeader />
     <PrelaunchPage />
+    <noscript>
+      <img
+        src="https://api.swetrix.com/log/noscript?pid=eIvp9IaBaEU2"
+        alt=""
+        referrerpolicy="no-referrer-when-downgrade"
+      />
+    </noscript>
   </div>
 </template>
 
